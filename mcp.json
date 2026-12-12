@@ -1,0 +1,1 @@
+{"mcpServers":{"pluck":{"type":"http","url":"https://plucklive.com/api/mcp"},"shop-local":{"args":["src/server.js"],"command":"node","env":{"PLUCK_MODE":"free"}}}}
